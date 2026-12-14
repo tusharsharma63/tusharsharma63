@@ -14,7 +14,7 @@
 <br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-tusharsharma63-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tusharsharma63)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/tushar-sharma-50752538a
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tushar-sharma-50752538a
 )
 [![Email](https://img.shields.io/badge/Email-Say%20hello-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:jangrasharma63@gmail.com)
 
@@ -88,24 +88,38 @@ I'm curious about new technologies and committed to improving through consistent
 <div align="center">
 
 <a href="https://github.com/tusharsharma63">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tusharsharma63&bg_color=0B1020&color=C9D1D9&line=22D3EE&point=8B5CF6&area=true&area_color=1B1B3A&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tusharsharma63&bg_color=0B1020&color=C9D1D9&line=22D3EE&point=8B5CF6&area=true&area_color=1B1B3A&hide_border=true" width="100%" alt="GitHub Contribution Activity" />
 </a>
 
 </div>
 
 ---
 
-## Featured Projects
+## 🎯 Development Focus
 
-*Project highlights will be added here as I build and publish them.*
+<div align="center">
 
-<table>
-  <tr>
-    <td align="center"><a href="YOUR_PROJECT_REPOSITORY_URL"><strong>Project Name</strong></a> — Briefly describe what it does and the technologies used.</td>
-    <td align="center"><a href="YOUR_PROJECT_REPOSITORY_URL"><strong>Project Name</strong></a> — Briefly describe what it does and the technologies used.</td>
-    <td align="center"><a href="YOUR_PROJECT_REPOSITORY_URL"><strong>Project Name</strong></a> — Briefly describe what it does and the technologies used.</td>
-  </tr>
-</table>
+| Area | Focus |
+|:---:|:---|
+| 💻 Frontend | Responsive UI & React Development |
+| ⚙️ Backend | Node.js, Express.js & REST APIs |
+| 🗄️ Database | MongoDB & Database Management |
+| 🧠 Problem Solving | Data Structures & Algorithms in Java |
+| 🚀 Full Stack | Building Complete Web Applications |
+
+</div>
+
+---
+
+## 💡 My Developer Mindset
+
+<div align="center">
+
+**Learn continuously. Build consistently. Improve relentlessly.**
+
+I believe in learning by building, writing clean code, and turning ideas into practical solutions.
+
+</div>
 
 ---
 
@@ -114,7 +128,8 @@ I'm curious about new technologies and committed to improving through consistent
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-View%20Profile-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tusharsharma63)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:YOUR_EMAIL_ADDRESS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tushar-sharma-50752538a
+)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:jangrasharma63@gmail.com)
 
 </div>
